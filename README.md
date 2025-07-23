@@ -2,6 +2,10 @@
 
 A simple Model Context Protocol (MCP) server that provides weather information for any location.
 
+<a href="https://glama.ai/mcp/servers/@le-yo/weather-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@le-yo/weather-mcp/badge" alt="Weather Server MCP server" />
+</a>
+
 ## What is MCP?
 
 The Model Context Protocol (MCP) is a standardized way for AI applications and agents to connect with data sources and tools. It allows AI models like Claude to interact with your local system, external services, and custom tools through a standardized interface.
